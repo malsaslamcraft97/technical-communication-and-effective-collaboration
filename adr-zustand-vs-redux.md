@@ -1,7 +1,7 @@
 # ADR-001: State Management — Zustand over Redux Toolkit
 
 **Status:** Accepted  
-**Date:** 2025  
+**Date:** 27 April, 2026  
 **Deciders:** Frontend Team
 
 ---
