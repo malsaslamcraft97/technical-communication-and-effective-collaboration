@@ -1,4 +1,4 @@
-# Day — Communication & Collaboration Skills
+# Day 10 — Communication & Collaboration Skills
 
 > **Focus:** Becoming a more effective technical communicator — at the right level of abstraction, with clarity, and with professional presence.
 
