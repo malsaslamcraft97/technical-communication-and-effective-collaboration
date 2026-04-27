@@ -2,7 +2,7 @@
 
 ## Zustand Data Flow
 
-![Zustand Data Flow](./digrams/zustand-create-design.png)
+![Zustand Data Flow](./diagrams/zustand-create-design.png)
 
 ## setState Flow (What Happens When You Update State)
 
