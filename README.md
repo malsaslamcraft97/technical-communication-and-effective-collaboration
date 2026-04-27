@@ -72,9 +72,9 @@ This prevents over-explaining, under-explaining, or explaining the wrong thing e
 
 ## Interview Reflection
 
-### Communication gaps I noticed
+### Wee bit of Communication gaps I noticed
 
-1. **Jumping to solutions before confirming scope** — In technical rounds, I tended to start explaining before fully understanding what level of depth was expected. Pausing to ask "how deep do you want me to go?" would've helped.
+1. **Overwhelming explanation** — In technical rounds, I tended to explain few things few times in details that were intended for a specific answers. Pausing to ask "how deep do you want me to go?" would've helped to channelize and improve overall answer.
 
 2. **Burying the lead** — When explaining design decisions, I gave the reasoning before the conclusion. BLUF would improve this significantly.
 
